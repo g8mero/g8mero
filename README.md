@@ -7,7 +7,7 @@
 
  **`~/in-progress`**
 
-**SparePages:**
+**SparePage:**
 Like Grammarly, but for clean print jobs. Flags wasteful print formatting in Google Docs and suggests eco-friendly fixes to reduce wasting ink& pages.
 
 
